@@ -1,5 +1,7 @@
 # Cybersecurity Portfolio
 
+Aspiring Cybersecurity Analyst | Focused on Web Security & Vulnerability Exploitation
+
 This repository presents my cybersecurity portfolio, highlighting my technical skills, hands-on projects, and learning progression in the field of offensive security. The purpose of this portfolio is to demonstrate my ability to analyze vulnerabilities, perform exploitation in controlled environments, and document findings in a structured and professional manner.
 
 ---
@@ -18,20 +20,11 @@ I am particularly interested in web application security and malware analysis. I
 
 ### Tools
 
-* Nmap
-* Recon-ng
-* Metasploit
-* Bettercap
-* Burp Suite
-* BloodHound
-* XSStrike
-* WhatWeb
-
-### Frequently Used Tools
-
-* Nmap
-* XSStrike
-* WhatWeb
+- **Recon & Scanning:** Nmap, WhatWeb  
+- **Web Testing:** Burp Suite, XSStrike  
+- **Exploitation:** Metasploit  
+- **Network Tools:** Bettercap  
+- **Active Directory:** BloodHound
 
 ### Programming
 
@@ -40,61 +33,17 @@ I am particularly interested in web application security and malware analysis. I
 
 ---
 
-## Learning Journey
-
-### What I Have Learned
-
-Through hands-on labs and bootcamp training, I have developed a foundational understanding of:
-
-* Reconnaissance and enumeration techniques
-* Basic web vulnerability exploitation (including SSRF)
-* Effective use of tools such as Nmap and Burp Suite
-
----
-
-### Challenges
-
-One of the main challenges I face is developing a strong analytical mindset before taking action. In cybersecurity, it is important not only to execute tools but also to understand the reasoning behind each step.
-
-Additionally, learning new tools can be challenging, as it requires a deep understanding of their functionality and use cases.
-
----
-
-### Problem-Solving Approach
-
-When facing difficulties, I usually:
-
-* Conduct research through documentation, search engines, or video tutorials
-* Use AI tools as a support to understand concepts more clearly
-* Prefer to study the theory first before applying it in practice
-
----
-
-### Current Focus
-
-I am currently participating in a cybersecurity bootcamp to strengthen my fundamentals.
-After completing the program, I plan to further develop my skills by practicing on platforms such as:
-
-* TryHackMe
-* Hack The Box
-* Portswigger Lab
-* Other CTF-based environments
-
----
-
-## Personal Background
-
-Outside of cybersecurity, I currently work as a contract employee in an administrative role (Sparepart Admin) at PT. JFE Steel Galvanizing Indonesia, where I manage inventory data and ensure accuracy in spare part tracking.
-
-In my free time, I enjoy playing badminton and mobile legends, which help me maintain a balance between work and continuous learning.
-
----
-
 ## Project Experience
+
+Below are selected hands-on projects demonstrating my practical skills in vulnerability analysis and exploitation.
+
+---
 
 ### Project: Exploiting SSRF — Basic SSRF Against Another Back-End System
 
 **Platform:** PortSwigger Web Security Academy Lab
+
+This project demonstrates how SSRF can be leveraged not only to access internal services, but also to perform internal network enumeration and exploitation.
 
 ---
 
@@ -301,3 +250,53 @@ A Server-Side Request Forgery (SSRF) vulnerability was identified, allowing acce
 * Internal host discovered (192.168.0.82)
 * Admin panel accessed
 * User successfully deleted
+
+---
+
+## Learning Journey
+
+### What I Have Learned
+
+Through hands-on labs and bootcamp training, I have developed a foundational understanding of:
+
+* Reconnaissance and enumeration techniques
+* Basic web vulnerability exploitation (including SSRF)
+* Effective use of tools such as Nmap and Burp Suite
+
+---
+
+### Challenges
+
+One of the main challenges I face is developing a strong analytical mindset before taking action. In cybersecurity, it is important not only to execute tools but also to understand the reasoning behind each step.
+
+Additionally, learning new tools can be challenging, as it requires a deep understanding of their functionality and use cases.
+
+---
+
+### Problem-Solving Approach
+
+When facing difficulties, I usually:
+
+* Conduct research through documentation, search engines, or video tutorials
+* Use AI tools as a support to understand concepts more clearly
+* Prefer to study the theory first before applying it in practice
+
+---
+
+### Current Focus
+
+I am currently participating in a cybersecurity bootcamp to strengthen my fundamentals.
+After completing the program, I plan to further develop my skills by practicing on platforms such as:
+
+* TryHackMe
+* Hack The Box
+* Portswigger Lab
+* Other CTF-based environments
+
+---
+
+## Personal Background
+
+Outside of cybersecurity, I currently work as a contract employee in an administrative role (Sparepart Admin) at PT. JFE Steel Galvanizing Indonesia, where I manage inventory data and ensure accuracy in spare part tracking.
+
+In my free time, I enjoy playing badminton and mobile games (such as Mobile Legends), which help me maintain a balance between work and continuous learning.
